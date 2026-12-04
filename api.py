@@ -6,8 +6,6 @@ import os
 from functools import wraps
 from dotenv import load_dotenv
 
-import utils.transport
-import utils.session
 # Load environment variables from .env file
 load_dotenv()
 
